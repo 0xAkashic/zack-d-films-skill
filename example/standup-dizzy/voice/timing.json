@@ -1,0 +1,53 @@
+{
+ "gap_s": 0.25,
+ "lines": [
+  {
+   "line": 1,
+   "text": "You stand up too fast — and suddenly the room goes black, and stars explode in front of your eyes!",
+   "start": 0.0,
+   "end": 5.454,
+   "duration": 5.454
+  },
+  {
+   "line": 2,
+   "text": "The moment you shot up, gravity yanked over half a litre of your blood straight down into your legs.",
+   "start": 5.704,
+   "end": 11.341,
+   "duration": 5.637
+  },
+  {
+   "line": 3,
+   "text": "And for a few seconds, almost none of it can climb back up to your brain.",
+   "start": 11.591,
+   "end": 15.72,
+   "duration": 4.129
+  },
+  {
+   "line": 4,
+   "text": "Your eyes starve first. The retina, desperate for blood, starts misfiring — and those broken signals are the stars you're seeing.",
+   "start": 15.97,
+   "end": 23.49,
+   "duration": 7.52
+  },
+  {
+   "line": 5,
+   "text": "Then the alarm hits. Sensors in your neck feel the pressure crashing, your heart slams into overdrive, and your blood vessels squeeze tight to force the blood back up.",
+   "start": 23.74,
+   "end": 33.426,
+   "duration": 9.685
+  },
+  {
+   "line": 6,
+   "text": "The stars fade, and your vision floods back. But if that rescue is even a few seconds too slow — your brain pulls the plug, and you faint.",
+   "start": 33.676,
+   "end": 41.385,
+   "duration": 7.71
+  }
+ ],
+ "speech_total_s": 40.135,
+ "vo_total_s": 41.385,
+ "fps": 30,
+ "total_frames": 1242,
+ "master": "vo.wav: 48 kHz mono, -14.37 LUFS, TP -1.04 (loudnorm x2 + pure gain trim, no alimiter)",
+ "voice": "OmniVoice Dan clone, VoiceStudio profile 9d3b824c"
+}

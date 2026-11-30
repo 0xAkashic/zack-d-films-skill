@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender build outputs (rebuilt from the stage scripts)
+*.blend
+*.blend1
+*.blend2
+
+# Render / assembly outputs (project-root build folders only)
+*.mp4
+*.wav
+*.log
+/render/
+/out/
+/gate_stills/
+/frames/
+
+# OS
+.DS_Store
+Thumbs.db
